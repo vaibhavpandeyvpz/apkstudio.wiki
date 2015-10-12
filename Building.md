@@ -1,0 +1,1 @@
+This page will provide a common instruction-set along with screenshots to help you build **APK Studio** from source code. These steps & screenshots were recorded on **KDE** *Linux* distribution. However, not much of these will differ for any other [Qt](http://doc.qt.io/qt-5/supported-platforms.html) supported platform.
