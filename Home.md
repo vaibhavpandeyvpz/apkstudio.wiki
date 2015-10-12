@@ -1,1 +1,1 @@
-Welcome to the **apkstudio** wiki!
+Welcome to the **APK Studio** wiki!
