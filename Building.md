@@ -10,34 +10,34 @@ cd apkstudio
 git checkout tags/3.0.0-b5
 ```
 
-2. Fire up **Qt Creator** and click on **Open Project** as shown below.
+3. Fire up **Qt Creator** and click on **Open Project** as shown below.
 
 ![Screenshot #1](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/1.png)
 
-3. Navigate to the directory where you cloned [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) and select **apkstudio.pro** file.
+4. Navigate to the directory where you cloned [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) and select **apkstudio.pro** file.
 
 ![Screenshot #2](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/2.png)
 
-4. You can select your **Toolchain** (Kits) or leave them default. Change you build output folder (if needed) and click **Configure**.
+5. You can select your **Toolchain** (Kits) or leave them default. Change you build output folder (if needed) and click **Configure**.
 
 ![Screenshot #3](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/3.png)
 
-5. Change you build configuration from **Debug** to **Release**.
+6. Change you build configuration from **Debug** to **Release**.
 
 ![Screenshot #4](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/4.png)
 
-6. From the **Main Menu**, navigate to *Tools* > *External* > *Linguist* > *Release Translations (lrelease)* to compile language file(s).
+7. From the **Main Menu**, navigate to *Tools* > *External* > *Linguist* > *Release Translations (lrelease)* to compile language file(s).
 
 ![Screenshot #5](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/5.png)
 
-7. From the **Main Menu**, select to *Build* > *Build All*.
+8. From the **Main Menu**, select to *Build* > *Build All*.
 
 ![Screenshot #6](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/6.png)
 
-7. Wait for the compilation to complete. It will take 1-2 minutes on most PCs.
+9. Wait for the compilation to complete. It will take 1-2 minutes on most PCs.
 
 ![Screenshot #7](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/7.png)
 
-8. Click on **Run** from the *bottom*-*left* of the **Qt Creator** and [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) should launch now.
+10. Click on **Run** from the *bottom*-*left* of the **Qt Creator** and [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) should launch now.
 
 ![Screenshot #8](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/8.png)
