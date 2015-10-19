@@ -3,12 +3,12 @@ This page will provide a common instruction-set along with screenshots to help y
 - First off if you do not have Qt 5 installed on your PC, let's go download it from [here](http://www.qt.io/download-open-source/#section-2) and then **Install** it.
 
 - Clone the source code from [Github](https://github.com/vaibhavpandeyvpz/apkstudio) repository as follows:
-```shell
-git clone https://github.com/vaibhavpandeyvpz/apkstudio
-cd apkstudio
-# You may want to build a release, instead of development master
-git checkout tags/3.0.0-b5
-```
+  ```shell
+  git clone https://github.com/vaibhavpandeyvpz/apkstudio
+  cd apkstudio
+  # You may want to build a release, instead of development master
+  git checkout tags/3.0.0-b5
+  ```
 
 - Fire up **Qt Creator** and click on **Open Project** as shown below.
 
