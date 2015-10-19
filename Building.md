@@ -1,20 +1,20 @@
 This page will provide a common instruction-set along with screenshots to help you build **APK Studio** from source code. These steps & screenshots were recorded on **KDE** *Linux* distribution. However, not much of these will differ for any other [Qt](http://doc.qt.io/qt-5/supported-platforms.html) supported platform.
 
-- First off if you do not have Qt 5 installed on your PC, let's go download it from [here](http://www.qt.io/download-open-source/#section-2) and then **Install** it.
+1. First off if you do not have Qt 5 installed on your PC, let's go download it from [here](http://www.qt.io/download-open-source/#section-2) and then **Install** it.
 
-- Clone the source code from [Github](https://github.com/vaibhavpandeyvpz/apkstudio) repository as follows:
-  ```shell
-  git clone https://github.com/vaibhavpandeyvpz/apkstudio
-  cd apkstudio
-  # You may want to build a release, instead of development master
-  git checkout tags/3.0.0-b5
-  ```
+2. Clone the source code from [Github](https://github.com/vaibhavpandeyvpz/apkstudio) repository as follows:
+   ```shell
+   git clone https://github.com/vaibhavpandeyvpz/apkstudio
+   cd apkstudio
+   # You may want to build a release, instead of development master
+   git checkout tags/3.0.0-b5
+   ```
 
-- Fire up **Qt Creator** and click on **Open Project** as shown below.
+3. Fire up **Qt Creator** and click on **Open Project** as shown below.
 
-![Screenshot #1](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/1.png)
+   ![Screenshot #1](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/1.png)
 
-- Navigate to the directory where you cloned [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) and select **apkstudio.pro** file.
+4. Navigate to the directory where you cloned [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) and select **apkstudio.pro** file.
 
 ![Screenshot #2](https://github.com/vaibhavpandeyvpz/apkstudio/raw/master/external/wiki/building/2.png)
 
