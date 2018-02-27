@@ -7,7 +7,7 @@ This page will provide a common instruction-set along with screenshots to help y
    git clone https://github.com/vaibhavpandeyvpz/apkstudio
    cd apkstudio
    # You may want to build a release, instead of development master
-   git checkout tags/3.0.0-b5
+   git checkout -b test-release
    ```
 
 3. Fire up **Qt Creator** and click on **Open Project** as shown below.
