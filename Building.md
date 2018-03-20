@@ -19,7 +19,7 @@
 ### Building with Qt Creator
 1. First off, if you do not have Qt 5 installed, download it from [here](http://www.qt.io/download-open-source/#section-2) and then **Install** it.
 
-2. [Download](https://github.com/vaibhavpandeyvpz/ApkStudio/archive/master.zip) or Clone the source code from [Github](https://github.com/vaibhavpandeyvpz/apkstudio) repository as follows:
+2. [Download](https://github.com/vaibhavpandeyvpz/apkstudio/archive/master.zip) or Clone the source code from [Github](https://github.com/vaibhavpandeyvpz/apkstudio) repository as follows:
    ```shell
    git clone https://github.com/vaibhavpandeyvpz/apkstudio
    ```
